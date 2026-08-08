@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reference-l2p5b8.privatetalks.online/sitemap.xml
